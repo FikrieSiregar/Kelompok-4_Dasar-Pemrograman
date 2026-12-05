@@ -1,0 +1,8 @@
+# Cache otomatis Python (tidak perlu diupload ke GitHub)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# File bawaan sistem operasi
+.DS_Store
+Thumbs.db
