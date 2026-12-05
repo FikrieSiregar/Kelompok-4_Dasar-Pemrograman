@@ -13,6 +13,7 @@ from tampilan import (
 
 
 def tampilkan_statistik(data_buku, data_riwayat):
+    # Menampilkan statistik koleksi, peminjaman, dan pengembalian buku perpustakaan.
     bersihkan_layar()
     tampilkan_header(
         "STATISTIK LITERASI & DAMPAK SDGs 4",
