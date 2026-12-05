@@ -1,5 +1,5 @@
 # Modul 6: Program Utama (Jalankan file ini untuk memulai aplikasi)
-# Commit: Muhammad Fikrie Akbar Siregar
+# Commit: Zefanya Jordan Ginting
 from data import daftar_buku, daftar_kutipan, riwayat_peminjaman
 from tampilan import (
     bersihkan_layar,
